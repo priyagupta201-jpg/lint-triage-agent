@@ -1,0 +1,2 @@
+memory_pool.cpp:17:8: warning: variable 'MemPool_Size' does not follow naming convention [readability-identifier-naming]
+memory_pool.cpp:55:6: warning: function 'AllocateBlock' does not follow naming convention [readability-identifier-naming]

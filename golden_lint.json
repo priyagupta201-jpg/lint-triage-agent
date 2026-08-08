@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "sim_scheduler.cpp.lint",
+    "expected_category": "BUG",
+    "expected_severity": "critical",
+    "note": "uninitialized variable in simulation scheduler — wrong branch can cause simulation failure or hang, critical in EDA context"
+  },
+  {
+    "filename": "event_queue.cpp.lint",
+    "expected_category": "STYLE",
+    "expected_severity": "low",
+    "note": "missing return in non-void function — caught at compile time with -Werror, never reaches runtime"
+  },
+  {
+    "filename": "vsp_pass.cpp.lint",
+    "expected_category": "REVIEW",
+    "expected_severity": "medium",
+    "note": "unused variables — could be forgotten assignment or placeholder"
+  },
+  {
+    "filename": "memory_pool.cpp.lint",
+    "expected_category": "STYLE",
+    "expected_severity": "low",
+    "note": "naming convention violation (PascalCase instead of snake_case) — purely cosmetic, no runtime impact"
+  },
+  {
+    "filename": "netlist_parser.cpp.lint",
+    "expected_category": "IGNORE",
+    "expected_severity": "low",
+    "note": "line length + function length suggestions — informational only"
+  }
+]

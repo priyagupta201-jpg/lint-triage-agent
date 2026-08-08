@@ -1,0 +1,2 @@
+netlist_parser.cpp:301:121: warning: line exceeds 120 characters [whitespace/line_length]
+netlist_parser.cpp:418:1: warning: consider breaking this function into smaller units [function/length]
