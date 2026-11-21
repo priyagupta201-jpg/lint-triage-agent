@@ -44,10 +44,13 @@ sim_scheduler.cpp:38:9: note: 'timeout_cycles' declared here
 **Output** — structured JSON from the triage agent:
 ```json
 {
-  "category":  "BUG",
-  "severity":  "critical",
-  "reasoning": "Uninitialized variable in simulation scheduler. If timeout_cycles holds garbage, the branch condition is undefined — can cause simulation hang or wrong early exit. Critical in EDA runtime context.",
-  "action":    "Initialize timeout_cycles at declaration: int timeout_cycles = 0; and verify correct default."
+  "filename":      "sim_scheduler.cpp",
+  "line_no":       "42",
+  "rule_id":       "-Wuninitialized",
+  "message":       "'timeout_cycles' is used uninitialized",
+  "category":      "BUG",
+  "severity":      "medium",
+  "suggested_fix": "Initialize 'timeout_cycles' before use."
 }
 ```
 
