@@ -104,5 +104,5 @@ The agent is treated as a **design under test**: `golden_lint.json` is the expec
 ## Limitations
 
 - **Synthetic data** — built on 5 synthetic lint warnings; production use needs a larger golden set from real codebases.
-- **Keyword-based kb retrieval** — upgrading to full vector DB would improve recall on large knowledge bases.
+- **In-memory embedding search** — upgrading to a persistent vector DB (e.g., Qdrant/pgvector) would scale to millions of historical warnings.
 - **No auto-fix** — classifies and recommends; applying the fix and re-linting to confirm is the next step.
