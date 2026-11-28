@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+# personal prep notes
+*_QA.html
+*_flowchart.html
+*interview*.md
+*prep*.md
